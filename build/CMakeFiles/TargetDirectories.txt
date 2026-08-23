@@ -1,0 +1,5 @@
+/Users/groszewski/6502-sim/build/CMakeFiles/cpu_lib.dir
+/Users/groszewski/6502-sim/build/CMakeFiles/main.dir
+/Users/groszewski/6502-sim/build/CMakeFiles/test.dir
+/Users/groszewski/6502-sim/build/CMakeFiles/edit_cache.dir
+/Users/groszewski/6502-sim/build/CMakeFiles/rebuild_cache.dir

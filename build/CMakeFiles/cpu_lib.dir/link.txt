@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcpu_lib.a CMakeFiles/cpu_lib.dir/src/memory.cpp.o CMakeFiles/cpu_lib.dir/src/cpu.cpp.o
+/usr/bin/ranlib libcpu_lib.a

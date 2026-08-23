@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/groszewski/6502-sim/build",
+  "command": "/usr/bin/c++  -I/Users/groszewski/6502-sim/include -std=gnu++20 -arch arm64 -Wall -o CMakeFiles/cpu_lib.dir/src/memory.cpp.o -c /Users/groszewski/6502-sim/src/memory.cpp",
+  "file": "/Users/groszewski/6502-sim/src/memory.cpp",
+  "output": "CMakeFiles/cpu_lib.dir/src/memory.cpp.o"
+},
+{
+  "directory": "/Users/groszewski/6502-sim/build",
+  "command": "/usr/bin/c++  -I/Users/groszewski/6502-sim/include -std=gnu++20 -arch arm64 -Wall -o CMakeFiles/cpu_lib.dir/src/cpu.cpp.o -c /Users/groszewski/6502-sim/src/cpu.cpp",
+  "file": "/Users/groszewski/6502-sim/src/cpu.cpp",
+  "output": "CMakeFiles/cpu_lib.dir/src/cpu.cpp.o"
+},
+{
+  "directory": "/Users/groszewski/6502-sim/build",
+  "command": "/usr/bin/c++  -I/Users/groszewski/6502-sim/include -std=gnu++20 -arch arm64 -Wall -o CMakeFiles/main.dir/src/main.cpp.o -c /Users/groszewski/6502-sim/src/main.cpp",
+  "file": "/Users/groszewski/6502-sim/src/main.cpp",
+  "output": "CMakeFiles/main.dir/src/main.cpp.o"
+}
+]
